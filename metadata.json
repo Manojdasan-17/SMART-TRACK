@@ -1,0 +1,10 @@
+{
+  "name": "Remix SMART TRACK — Rural Public Bus Live Tracking \u0026 Passenger Information",
+  "description": "Your Village. Your Bus. Your Time. Live rural public bus tracking, independent directional route timetables, driver mobile GPS console, and transit operations dashboard.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
